@@ -44,9 +44,9 @@ var PROPIEDADES = [
     categoria: "Comercial",
     etiqueta: "Nuevo",
     tipo: "Oficinas privadas todo incluido",
-    precio: "Desde $5,000 mensuales · Precios negociables",
+    precio: "Desde $5,500 mensuales · Precios negociables",
     direccion: "San Fernando 303, Col. La Martinica, León",
-    descripcion: "16 oficinas privadas de 6 a 28 m² con todos los servicios incluidos. Al rentar eliges si la quieres amueblada o sin amueblar. Gestiona tu oficina desde la nueva App JEGAR con inteligencia artificial: tu asistente agenda citas, confirma a tus clientes por WhatsApp y reserva la sala de juntas por ti. Precios negociables, abiertos a propuestas.",
+    descripcion: "Oficinas privadas de 7 a 28 m² con todos los servicios incluidos. Al rentar eliges si la quieres amueblada o sin amueblar. Gestiona tu oficina desde la nueva App JEGAR con inteligencia artificial: tu asistente agenda citas, confirma a tus clientes por WhatsApp y reserva la sala de juntas por ti. Precios negociables, abiertos a propuestas.",
     incluye: [
       "Luz e internet",
       "Recepción para tus clientes",
@@ -91,13 +91,6 @@ var PROPIEDADES = [
         ]
       },
       {
-        nombre: "Oficina 5",
-        detalle: "6.25 m² · Planta baja · $5,000 mensuales",
-        fotos: [
-          "img/san-fernando-303-oficina-5.jpg"
-        ]
-      },
-      {
         nombre: "Oficina 6",
         detalle: "8.40 m² · Planta baja · $6,000 mensuales",
         fotos: [
@@ -109,20 +102,6 @@ var PROPIEDADES = [
         detalle: "9.40 m² · Planta baja · $6,500 mensuales",
         fotos: [
           "img/san-fernando-303-oficina-7.jpg"
-        ]
-      },
-      {
-        nombre: "Oficina 8",
-        detalle: "6.80 m² · Planta baja · $5,000 mensuales",
-        fotos: [
-          "img/san-fernando-303-oficina-8.jpg"
-        ]
-      },
-      {
-        nombre: "Oficina 9",
-        detalle: "12.00 m² · Planta baja · Ventana que abre · $8,000 mensuales",
-        fotos: [
-          "img/san-fernando-303-oficina-9.jpg"
         ]
       },
       {
@@ -233,147 +212,18 @@ var PROPIEDADES = [
     ]
   },
   {
-    nombre: "Casa Magnolia",
-    categoria: "Habitacional",
-    tipo: "Suites de estancia corta y larga",
-    precio: "$6,500 mensuales",
-    direccion: "Pedro Moreno 243A, Zona Centro, León",
-    descripcion: "Suites con baño propio y servicios incluidos.",
-    incluye: [
-      "Aire acondicionado",
-      "Limpieza",
-      "Restaurante",
-      "Spa"
-    ],
-    titulo_unidades: "Suites disponibles",
-    locales: [
-      {
-        nombre: "Suite 1",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-1-1.jpg",
-          "img/casa-magnolia-hab-1-2.jpg",
-          "img/casa-magnolia-hab-1-3.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 2",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-2-1.jpg",
-          "img/casa-magnolia-hab-2-2.jpg",
-          "img/casa-magnolia-hab-2-3.jpg",
-          "img/casa-magnolia-hab-2-4.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 3",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-3-1.jpg",
-          "img/casa-magnolia-hab-3-2.jpg",
-          "img/casa-magnolia-hab-3-3.jpg",
-          "img/casa-magnolia-hab-3-4.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 4",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-4-1.jpg",
-          "img/casa-magnolia-hab-4-2.jpg",
-          "img/casa-magnolia-hab-4-3.jpg",
-          "img/casa-magnolia-hab-4-4.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 5",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-5-1.jpg",
-          "img/casa-magnolia-hab-5-2.jpg",
-          "img/casa-magnolia-hab-5-3.jpg",
-          "img/casa-magnolia-hab-5-4.jpg",
-          "img/casa-magnolia-hab-5-5.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 6",
-        detalle: "Con balcón · Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-6-1.jpg",
-          "img/casa-magnolia-hab-6-2.jpg",
-          "img/casa-magnolia-hab-6-3.jpg",
-          "img/casa-magnolia-hab-6-4.jpg",
-          "img/casa-magnolia-hab-6-5.jpg",
-          "img/casa-magnolia-hab-6-6.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 7",
-        detalle: "Con balcón · Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-7-1.jpg",
-          "img/casa-magnolia-hab-7-2.jpg",
-          "img/casa-magnolia-hab-7-3.jpg",
-          "img/casa-magnolia-hab-7-4.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 8",
-        detalle: "Con terraza privada · Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-8-1.jpg",
-          "img/casa-magnolia-hab-8-2.jpg",
-          "img/casa-magnolia-hab-8-3.jpg",
-          "img/casa-magnolia-hab-8-4.jpg",
-          "img/casa-magnolia-hab-8-5.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 9",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-9-1.jpg",
-          "img/casa-magnolia-hab-9-2.jpg",
-          "img/casa-magnolia-hab-9-3.jpg",
-          "img/casa-magnolia-hab-9-4.jpg",
-          "img/casa-magnolia-hab-9-5.jpg"
-        ]
-      },
-      {
-        nombre: "Suite 10",
-        detalle: "Baño propio · $6,500 mensuales",
-        fotos: [
-          "img/casa-magnolia-hab-10-1.jpg",
-          "img/casa-magnolia-hab-10-2.jpg",
-          "img/casa-magnolia-hab-10-3.jpg",
-          "img/casa-magnolia-hab-10-4.jpg"
-        ]
-      }
-    ],
-    fachada: [
-      "img/casa-magnolia-general-1.jpg",
-      "img/casa-magnolia-general-2.jpg",
-      "img/casa-magnolia-general-3.jpg",
-      "img/casa-magnolia-general-4.jpg",
-      "img/casa-magnolia-general-5.jpg",
-      "img/casa-magnolia-general-6.jpg"
-    ]
-  },
-  {
     nombre: "Casa Azul",
     categoria: "Comercial",
     etiqueta: "Low cost · Ideal para emprendedores",
     tipo: "",
-    precio: "Desde $3,000 mensuales",
+    precio: "$2,800 mensuales",
     direccion: "Cesáreo Boillot 313, Col. Panorama, León",
     descripcion: "Espacios de 10 m², pensados para emprendedores que van comenzando. Las fotos de la propiedad muestran las áreas comunes.",
     titulo_unidades: "Espacio disponible",
     locales: [
       {
         nombre: "Consultorio 2",
-        detalle: "10 m² · $3,000 mensuales",
+        detalle: "10 m² · $2,800 mensuales",
         fotos: [
           "img/casa-azul-consultorio-2a.jpg",
           "img/casa-azul-consultorio-2b.jpg"
@@ -440,39 +290,16 @@ var PROPIEDADES = [
     ]
   },
   {
-    nombre: "Casa Kelly",
-    categoria: "Comercial",
-    tipo: "Consultorio u oficina",
-    precio: "$6,500 mensuales",
-    direccion: "San Javier 214, Col. La Martinica, León",
-    descripcion: "Espacio de 16 m² para consultorio u oficina.",
-    fachada: [
-      "img/casa-kelly-fachada-2.jpg",
-      "img/casa-kelly-espacio-1.jpg",
-      "img/casa-kelly-comedor.jpg",
-      "img/casa-kelly-patio-cocina.jpg",
-      "img/casa-kelly-recepcion.jpg"
-    ]
-  },
-  {
     nombre: "Esquina Arbide",
     categoria: "Comercial",
     tipo: "Consultorios y oficinas",
-    precio: "Desde $3,000 mensuales",
+    precio: "$3,000 mensuales",
     direccion: "Veracruz 703, Col. Arbide, León",
-    titulo_unidades: "Espacios disponibles",
+    titulo_unidades: "Espacio disponible",
     locales: [
       {
-        nombre: "Espacio 6",
-        detalle: "10 m² · $3,000 mensuales",
-        fotos: [
-          "img/esquina-arbide-espacio-6-1.jpg",
-          "img/esquina-arbide-espacio-6-2.jpg"
-        ]
-      },
-      {
         nombre: "Consultorio 7",
-        detalle: "$3,500 mensuales",
+        detalle: "$3,000 mensuales",
         fotos: [
           "img/esquina-arbide-espacio-7-1.jpg"
         ]
@@ -517,7 +344,7 @@ var PROPIEDADES = [
       {
         nombre: "Loft 4",
         detalle: "$6,000 mensuales",
-        fotos: ["img/lofts-arbide-fachada.jpg"]
+        fotos: ["img/lofts-arbide-loft-4.jpg", "img/lofts-arbide-fachada.jpg"]
       }
     ],
     fachada: ["img/lofts-arbide-fachada.jpg"]
@@ -549,16 +376,6 @@ var PROPIEDADES = [
       },
       { nombre: "Loft B", detalle: "Amueblado · $4,500 mensuales", fotos: [] },
       {
-        nombre: "Loft 10",
-        detalle: "Amueblado · $5,500 mensuales",
-        fotos: [
-          "img/lofts-arts-10-1.jpg",
-          "img/lofts-arts-10-2.jpg",
-          "img/lofts-arts-10-3.jpg",
-          "img/lofts-arts-10-4.jpg"
-        ]
-      },
-      {
         nombre: "Loft C",
         detalle: "Amueblado · $4,000 mensuales",
         fotos: [
@@ -567,7 +384,15 @@ var PROPIEDADES = [
           "img/lofts-arts-c-3.jpg"
         ]
       },
-      { nombre: "Loft 11", detalle: "Amueblado · $7,000 mensuales", fotos: [] },
+      {
+        nombre: "Loft 3B",
+        detalle: "Amueblado · $5,500 mensuales",
+        fotos: [
+          "img/lofts-arts-3b-1.jpg",
+          "img/lofts-arts-3b-2.jpg"
+        ]
+      },
+      { nombre: "Loft 5", detalle: "Amueblado · $6,000 mensuales", fotos: [] },
       { nombre: "Loft 12", detalle: "Amueblado · $6,300 mensuales · Próximamente", fotos: [] }
     ],
     fachada: ["img/lofts-arts-fachada.jpg"]
@@ -576,15 +401,15 @@ var PROPIEDADES = [
     nombre: "Casa México 205",
     categoria: "Habitacional",
     tipo: "Habitaciones",
-    precio: "Desde $3,000 mensuales",
+    precio: "Desde $2,500 mensuales",
     direccion: "Av. México 205, Col. La Moderna, León",
     descripcion: "Ubicada enfrente del IMSS T1. Contamos con habitaciones con baño propio y con baño compartido. Agenda una cita para conocer más detalles.",
     titulo_unidades: "Habitaciones disponibles",
     locales: [
+      { nombre: "Habitación 2", detalle: "$2,500 mensuales", fotos: [] },
       { nombre: "Habitación 8", detalle: "$3,000 mensuales", fotos: [] },
       { nombre: "Habitación 23", detalle: "Baño compartido · $3,000 mensuales", fotos: [] },
       { nombre: "Habitación 24", detalle: "Baño compartido · $3,000 mensuales", fotos: [] },
-      { nombre: "Habitación 26", detalle: "Baño propio · $4,000 mensuales", fotos: [] },
       { nombre: "Habitación 27", detalle: "Clóset grande y baño propio · $5,500 mensuales", fotos: [] }
     ],
     fachada: [
@@ -593,29 +418,6 @@ var PROPIEDADES = [
       "img/casa-mexico-205-2.jpg",
       "img/casa-mexico-205-3.jpg",
       "img/casa-mexico-205-4.jpg"
-    ]
-  },
-  {
-    nombre: "Downtown León",
-    categoria: "Habitacional",
-    tipo: "Habitaciones",
-    precio: "Desde $3,000 mensuales",
-    direccion: "Justo Sierra 509, Zona Centro, León",
-    descripcion: "En el corazón de la Zona Centro. Todas las habitaciones cuentan con baño propio. Depósito de solo $500. Agenda una cita para conocer más detalles: lunes a viernes de 9:00 a 16:00 h y sábados de 9:00 a 14:00 h.",
-    titulo_unidades: "Habitación disponible",
-    locales: [
-      { nombre: "Habitación 303", detalle: "Baño propio · $3,000 mensuales", fotos: [] }
-    ],
-    fachada: [
-      "img/downtown-leon-fachada.jpg",
-      "img/downtown-leon-1.jpg",
-      "img/downtown-leon-2.jpg",
-      "img/downtown-leon-3.jpg",
-      "img/downtown-leon-4.jpg",
-      "img/downtown-leon-5.jpg",
-      "img/downtown-leon-6.jpg",
-      "img/downtown-leon-7.jpg",
-      "img/downtown-leon-8.jpg"
     ]
   },
   {
@@ -661,7 +463,6 @@ var PROPIEDADES = [
     descripcion: "Habitaciones en la Col. Panorama. Agenda una cita para conocerlas.",
     titulo_unidades: "Habitaciones disponibles",
     locales: [
-      { nombre: "Habitación 1", detalle: "$3,000 mensuales", fotos: [] },
       {
         nombre: "Habitación 2",
         detalle: "$3,000 mensuales",
@@ -670,6 +471,7 @@ var PROPIEDADES = [
           "img/panorama-321-hab-2-2.jpg"
         ]
       },
+      { nombre: "Habitación 3", detalle: "$3,000 mensuales", fotos: [] },
       { nombre: "Habitación 5", detalle: "$3,000 mensuales", fotos: [] }
     ],
     fachada: ["img/avenida-panorama-fachada.jpg"]
