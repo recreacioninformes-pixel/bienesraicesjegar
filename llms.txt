@@ -26,20 +26,17 @@
 
 ### Enjambre - Centro de Negocios
 - Tipo: Oficinas privadas todo incluido (Comercial)
-- Precio: Desde $5,000 mensuales · Precios negociables MXN
+- Precio: Desde $5,500 mensuales · Precios negociables MXN
 - Dirección: San Fernando 303, Col. La Martinica, León, Guanajuato, México
-- 16 oficinas privadas de 6 a 28 m² con todos los servicios incluidos. Al rentar eliges si la quieres amueblada o sin amueblar. Gestiona tu oficina desde la nueva App JEGAR con inteligencia artificial: tu asistente agenda citas, confirma a tus clientes por WhatsApp y reserva la sala de juntas por ti. Precios negociables, abiertos a propuestas.
+- Oficinas privadas de 7 a 28 m² con todos los servicios incluidos. Al rentar eliges si la quieres amueblada o sin amueblar. Gestiona tu oficina desde la nueva App JEGAR con inteligencia artificial: tu asistente agenda citas, confirma a tus clientes por WhatsApp y reserva la sala de juntas por ti. Precios negociables, abiertos a propuestas.
 - Incluye: Luz e internet; Recepción para tus clientes; Limpieza; Cocina y comedor compartidos; Baños compartidos; Sala de juntas; App JEGAR con IA: agenda inteligente para tus citas; Recordatorios y confirmaciones automáticas por WhatsApp a tus clientes; Reserva de sala de juntas desde tu celular; Aviso al instante cuando llega tu cita o tu paquetería; Pagos, recibos y reportes de mantenimiento desde la app
 - Oficinas disponibles:
   - Oficina 1: 7.90 m² · Planta baja · $6,000 mensuales
   - Oficina 2: 9.45 m² · Planta baja · $6,500 mensuales
   - Oficina 3: 7.65 m² · Planta baja · Ventana que abre · $5,500 mensuales
   - Oficina 4: 8.25 m² · Planta baja · $6,000 mensuales
-  - Oficina 5: 6.25 m² · Planta baja · $5,000 mensuales
   - Oficina 6: 8.40 m² · Planta baja · $6,000 mensuales
   - Oficina 7: 9.40 m² · Planta baja · $6,500 mensuales
-  - Oficina 8: 6.80 m² · Planta baja · $5,000 mensuales
-  - Oficina 9: 12.00 m² · Planta baja · Ventana que abre · $8,000 mensuales
   - Oficina 10: 8.20 m² · Planta alta · $6,000 mensuales
   - Oficina 11: 21.30 m² · Planta alta · Ventanal · $13,000 mensuales
   - Oficina 12: 28.50 m² · Planta alta · Ventanal · $16,000 mensuales
@@ -70,11 +67,11 @@
   - Espacio 6: 20 m² · $6,000 mensuales
 
 ### Casa Azul
-- Precio: Desde $3,000 mensuales MXN
+- Precio: $2,800 mensuales MXN
 - Dirección: Cesáreo Boillot 313, Col. Panorama, León, Guanajuato, México
 - Espacios de 10 m², pensados para emprendedores que van comenzando. Las fotos de la propiedad muestran las áreas comunes.
 - Espacio disponible:
-  - Consultorio 2: 10 m² · $3,000 mensuales
+  - Consultorio 2: 10 m² · $2,800 mensuales
 
 ### Sananda Centro Holístico
 - Precio: Desde $3,000 mensuales MXN
@@ -93,39 +90,14 @@
   - Consultorio 8: $5,000 mensuales
   - Consultorio 9: $5,000 mensuales
 
-### Casa Kelly
-- Tipo: Consultorio u oficina (Comercial)
-- Precio: $6,500 mensuales MXN
-- Dirección: San Javier 214, Col. La Martinica, León, Guanajuato, México
-- Espacio de 16 m² para consultorio u oficina.
-
 ### Esquina Arbide
 - Tipo: Consultorios y oficinas (Comercial)
-- Precio: Desde $3,000 mensuales MXN
+- Precio: $3,000 mensuales MXN
 - Dirección: Veracruz 703, Col. Arbide, León, Guanajuato, México
-- Espacios disponibles:
-  - Espacio 6: 10 m² · $3,000 mensuales
-  - Consultorio 7: $3,500 mensuales
+- Espacio disponible:
+  - Consultorio 7: $3,000 mensuales
 
 ## Espacios habitacionales disponibles en renta
-
-### Casa Magnolia
-- Tipo: Suites de estancia corta y larga (Habitacional)
-- Precio: $6,500 mensuales MXN
-- Dirección: Pedro Moreno 243A, Zona Centro, León, Guanajuato, México
-- Suites con baño propio y servicios incluidos.
-- Incluye: Aire acondicionado; Limpieza; Restaurante; Spa
-- Suites disponibles:
-  - Suite 1: Baño propio · $6,500 mensuales
-  - Suite 2: Baño propio · $6,500 mensuales
-  - Suite 3: Baño propio · $6,500 mensuales
-  - Suite 4: Baño propio · $6,500 mensuales
-  - Suite 5: Baño propio · $6,500 mensuales
-  - Suite 6: Con balcón · Baño propio · $6,500 mensuales
-  - Suite 7: Con balcón · Baño propio · $6,500 mensuales
-  - Suite 8: Con terraza privada · Baño propio · $6,500 mensuales
-  - Suite 9: Baño propio · $6,500 mensuales
-  - Suite 10: Baño propio · $6,500 mensuales
 
 ### Catemaco 509
 - Tipo: Habitaciones (Habitacional)
@@ -152,30 +124,22 @@
 - Lofts disponibles:
   - Loft A: Amueblado · $6,000 mensuales
   - Loft B: Amueblado · $4,500 mensuales
-  - Loft 10: Amueblado · $5,500 mensuales
   - Loft C: Amueblado · $4,000 mensuales
-  - Loft 11: Amueblado · $7,000 mensuales
+  - Loft 3B: Amueblado · $5,500 mensuales
+  - Loft 5: Amueblado · $6,000 mensuales
   - Loft 12: Amueblado · $6,300 mensuales · Próximamente
 
 ### Casa México 205
 - Tipo: Habitaciones (Habitacional)
-- Precio: Desde $3,000 mensuales MXN
+- Precio: Desde $2,500 mensuales MXN
 - Dirección: Av. México 205, Col. La Moderna, León, Guanajuato, México
 - Ubicada enfrente del IMSS T1. Contamos con habitaciones con baño propio y con baño compartido. Agenda una cita para conocer más detalles.
 - Habitaciones disponibles:
+  - Habitación 2: $2,500 mensuales
   - Habitación 8: $3,000 mensuales
   - Habitación 23: Baño compartido · $3,000 mensuales
   - Habitación 24: Baño compartido · $3,000 mensuales
-  - Habitación 26: Baño propio · $4,000 mensuales
   - Habitación 27: Clóset grande y baño propio · $5,500 mensuales
-
-### Downtown León
-- Tipo: Habitaciones (Habitacional)
-- Precio: Desde $3,000 mensuales MXN
-- Dirección: Justo Sierra 509, Zona Centro, León, Guanajuato, México
-- En el corazón de la Zona Centro. Todas las habitaciones cuentan con baño propio. Depósito de solo $500. Agenda una cita para conocer más detalles: lunes a viernes de 9:00 a 16:00 h y sábados de 9:00 a 14:00 h.
-- Habitación disponible:
-  - Habitación 303: Baño propio · $3,000 mensuales
 
 ### La Salle 207
 - Tipo: Habitaciones (Habitacional)
@@ -198,8 +162,8 @@
 - Dirección: Av. Panorama 321, Col. Panorama, León, Guanajuato, México
 - Habitaciones en la Col. Panorama. Agenda una cita para conocerlas.
 - Habitaciones disponibles:
-  - Habitación 1: $3,000 mensuales
   - Habitación 2: $3,000 mensuales
+  - Habitación 3: $3,000 mensuales
   - Habitación 5: $3,000 mensuales
 
 ## Preguntas frecuentes
@@ -237,4 +201,4 @@ En JEGAR cada cliente es importante. Si necesitas un plazo distinto, con nuestra
 **¿Qué tipos de espacios comerciales ofrecen?**
 Disponemos de oficinas privadas, consultorios, locales comerciales y espacios corporativos adaptados a distintos giros de negocio.
 
-Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-11-25.
+Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-02.
