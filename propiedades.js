@@ -308,7 +308,11 @@ var PROPIEDADES = [
       {
         nombre: "Loft 4",
         detalle: "$6,000 mensuales",
-        fotos: ["img/lofts-arbide-loft-4.jpg", "img/lofts-arbide-fachada.jpg"]
+        fotos: [
+          "img/coahuila-705-loft-4-cocina.jpg",
+          "img/coahuila-705-loft-4-ventanal.jpg",
+          "img/coahuila-705-loft-4-bano.jpg"
+        ]
       }
     ],
     fachada: ["img/lofts-arbide-fachada.jpg"]
