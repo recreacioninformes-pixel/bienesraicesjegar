@@ -56,7 +56,6 @@
 - Precio: $15,000 mensuales MXN
 - Dirección: Blvd. Algeciras 1402, Col. Arbide, León, Guanajuato, México
 - Espacios disponibles:
-  - Local 1: 50 m² · $15,000 mensuales
   - Local 3: $15,000 mensuales · Próximamente
 
 ### Cañada Wellness Center
@@ -74,10 +73,9 @@
   - Consultorio 2: 10 m² · $2,800 mensuales
 
 ### Sananda Centro Holístico
-- Precio: Desde $3,000 mensuales MXN
+- Precio: $3,000 mensuales MXN
 - Dirección: Juan Bautista La Salle 603, Col. Panorama, León, Guanajuato, México
-- Espacios disponibles:
-  - Consultorio 1: 8 m² · $3,000 mensuales
+- Espacio disponible:
   - Cafetería: $3,000 mensuales
 
 ### Ayurveda Consultorios
@@ -125,9 +123,7 @@
   - Loft A: Amueblado · $6,000 mensuales
   - Loft B: Amueblado · $4,500 mensuales
   - Loft C: Amueblado · $4,000 mensuales
-  - Loft 3B: Amueblado · $5,500 mensuales
   - Loft 5: Amueblado · $6,000 mensuales
-  - Loft 12: Amueblado · $6,300 mensuales · Próximamente
 
 ### Casa México 205
 - Tipo: Habitaciones (Habitacional)
@@ -137,7 +133,6 @@
 - Habitaciones disponibles:
   - Habitación 2: $2,500 mensuales
   - Habitación 8: $3,000 mensuales
-  - Habitación 23: Baño compartido · $3,000 mensuales
   - Habitación 24: Baño compartido · $3,000 mensuales
   - Habitación 27: Clóset grande y baño propio · $5,500 mensuales
 
@@ -201,4 +196,4 @@ En JEGAR cada cliente es importante. Si necesitas un plazo distinto, con nuestra
 **¿Qué tipos de espacios comerciales ofrecen?**
 Disponemos de oficinas privadas, consultorios, locales comerciales y espacios corporativos adaptados a distintos giros de negocio.
 
-Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-02.
+Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-11.

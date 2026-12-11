@@ -180,15 +180,6 @@ var PROPIEDADES = [
     direccion: "Blvd. Algeciras 1402, Col. Arbide, León",
     fachada: "img/urban-center-fachada.jpg",
     locales: [
-      {
-        nombre: "Local 1",
-        detalle: "50 m² · $15,000 mensuales",
-        fotos: [
-          "img/urban-center-local-1-exterior.jpg",
-          "img/urban-center-local-1-interior-1.jpg",
-          "img/urban-center-local-1-interior-2.jpg"
-        ]
-      },
       { nombre: "Local 3", detalle: "$15,000 mensuales · Próximamente", fotos: [] }
     ]
   },
@@ -242,18 +233,10 @@ var PROPIEDADES = [
     categoria: "Comercial",
     etiqueta: "Low cost · Ideal para emprendedores",
     tipo: "",
-    precio: "Desde $3,000 mensuales",
+    precio: "$3,000 mensuales",
     direccion: "Juan Bautista La Salle 603, Col. Panorama, León",
-    titulo_unidades: "Espacios disponibles",
+    titulo_unidades: "Espacio disponible",
     locales: [
-      {
-        nombre: "Consultorio 1",
-        detalle: "8 m² · $3,000 mensuales",
-        fotos: [
-          "img/sananda-espacio-1.jpg",
-          "img/sananda-espacio-2.jpg"
-        ]
-      },
       {
         nombre: "Cafetería",
         detalle: "$3,000 mensuales",
@@ -384,16 +367,7 @@ var PROPIEDADES = [
           "img/lofts-arts-c-3.jpg"
         ]
       },
-      {
-        nombre: "Loft 3B",
-        detalle: "Amueblado · $5,500 mensuales",
-        fotos: [
-          "img/lofts-arts-3b-1.jpg",
-          "img/lofts-arts-3b-2.jpg"
-        ]
-      },
-      { nombre: "Loft 5", detalle: "Amueblado · $6,000 mensuales", fotos: [] },
-      { nombre: "Loft 12", detalle: "Amueblado · $6,300 mensuales · Próximamente", fotos: [] }
+      { nombre: "Loft 5", detalle: "Amueblado · $6,000 mensuales", fotos: [] }
     ],
     fachada: ["img/lofts-arts-fachada.jpg"]
   },
@@ -408,7 +382,6 @@ var PROPIEDADES = [
     locales: [
       { nombre: "Habitación 2", detalle: "$2,500 mensuales", fotos: [] },
       { nombre: "Habitación 8", detalle: "$3,000 mensuales", fotos: [] },
-      { nombre: "Habitación 23", detalle: "Baño compartido · $3,000 mensuales", fotos: [] },
       { nombre: "Habitación 24", detalle: "Baño compartido · $3,000 mensuales", fotos: [] },
       { nombre: "Habitación 27", detalle: "Clóset grande y baño propio · $5,500 mensuales", fotos: [] }
     ],
