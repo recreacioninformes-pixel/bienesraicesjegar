@@ -184,25 +184,6 @@ var PROPIEDADES = [
     ]
   },
   {
-    nombre: "Cañada Wellness Center",
-    categoria: "Comercial",
-    tipo: "Consultorios",
-    precio: "Desde $6,000 mensuales",
-    direccion: "Calle Cañada 408, Col. Jardines del Moral, León",
-    fachada: "img/canada-fachada.jpg",
-    titulo_unidades: "Consultorios disponibles",
-    locales: [
-      {
-        nombre: "Espacio 6",
-        detalle: "20 m² · $6,000 mensuales",
-        fotos: [
-          "img/canada-consultorio-1.jpg",
-          "img/canada-consultorio-2.jpg"
-        ]
-      }
-    ]
-  },
-  {
     nombre: "Casa Azul",
     categoria: "Comercial",
     etiqueta: "Low cost · Ideal para emprendedores",
@@ -586,12 +567,6 @@ var PORTAFOLIO = [
     categoria: "Habitacional",
     direccion: "Av. México 205, Col. La Moderna, León",
     foto: "img/casa-mexico-205-fachada.jpg"
-  },
-  {
-    nombre: "Cañada Wellness Center",
-    categoria: "Comercial",
-    direccion: "Calle Cañada 408, Col. Jardines del Moral, León",
-    foto: "img/canada-fachada.jpg"
   },
   {
     nombre: "Punto Panorama",
