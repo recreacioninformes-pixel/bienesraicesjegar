@@ -102,14 +102,6 @@
 - Habitación disponible:
   - Habitación 11: $2,200 mensuales
 
-### Coahuila 705
-- Tipo: Loft (Habitacional)
-- Precio: $6,000 mensuales MXN
-- Dirección: Coahuila 705, Col. Arbide, León, Guanajuato, México
-- Loft habitacional en la Col. Arbide. Agenda una cita para conocerlo.
-- Loft disponible:
-  - Loft 4: $6,000 mensuales
-
 ### Lofts Arts
 - Tipo: Mini lofts amueblados (Habitacional)
 - Precio: Desde $4,000 mensuales MXN
@@ -135,8 +127,9 @@
 - Tipo: Habitaciones (Habitacional)
 - Precio: $3,500 mensuales MXN
 - Dirección: Juan Bautista La Salle 207, Col. Panorama, León, Guanajuato, México
-- Habitación amueblada con baño compartido en la Col. Panorama. Agenda una cita para conocerla.
-- Incluye: Amueblada; Escritorio; Clóset; Baño compartido
+- Habitación disponible de inmediato en la Col. Panorama. Agenda una cita para conocerla.
+- Habitación disponible:
+  - Habitación 6: $3,500 mensuales
 
 ### Suecia 112
 - Tipo: Habitaciones (Habitacional)
