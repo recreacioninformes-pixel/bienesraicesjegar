@@ -56,20 +56,15 @@
 - Precio: $15,000 mensuales MXN
 - Dirección: Blvd. Algeciras 1402, Col. Arbide, León, Guanajuato, México
 - Espacios disponibles:
-  - Local 3: $15,000 mensuales · Próximamente
+  - Local 3: $15,000 mensuales · Disponibilidad inmediata
 
 ### Casa Azul
-- Precio: $2,800 mensuales MXN
+- Precio: $3,000 mensuales MXN
 - Dirección: Cesáreo Boillot 313, Col. Panorama, León, Guanajuato, México
 - Espacios de 10 m², pensados para emprendedores que van comenzando. Las fotos de la propiedad muestran las áreas comunes.
-- Espacio disponible:
-  - Consultorio 2: 10 m² · $2,800 mensuales
-
-### Sananda Centro Holístico
-- Precio: $3,000 mensuales MXN
-- Dirección: Juan Bautista La Salle 603, Col. Panorama, León, Guanajuato, México
-- Espacio disponible:
-  - Cafetería: $3,000 mensuales
+- Espacios disponibles:
+  - Consultorio 2: 10 m² · $3,000 mensuales
+  - Consultorio 5: $3,000 mensuales
 
 ### Ayurveda Consultorios
 - Tipo: Consultorios (Comercial)
@@ -77,6 +72,7 @@
 - Dirección: Puerto de Palos 122, Col. Arbide, León, Guanajuato, México
 - Consultorios disponibles:
   - Consultorio A: $4,000 mensuales
+  - Consultorio 5: $5,000 mensuales
   - Consultorio 7: $5,000 mensuales
   - Consultorio 8: $5,000 mensuales
   - Consultorio 9: $5,000 mensuales
@@ -87,6 +83,14 @@
 - Dirección: Veracruz 703, Col. Arbide, León, Guanajuato, México
 - Espacio disponible:
   - Consultorio 7: $3,000 mensuales
+
+### Punto Roca
+- Tipo: Espacio comercial (Comercial)
+- Precio: $10,000 mensuales MXN
+- Dirección: De la Roca 204, Col. Jardines del Moral, León, Guanajuato, México
+- Espacio comercial en la Col. Jardines del Moral. Se está terminando de preparar; agenda una cita para apartarlo.
+- Espacio próximamente disponible:
+  - Espacio 3: $10,000 mensuales · Próximamente
 
 ## Espacios habitacionales disponibles en renta
 
@@ -116,18 +120,16 @@
   - Loft A: Amueblado · $6,000 mensuales
   - Loft B: Amueblado · $4,500 mensuales
   - Loft C: Amueblado · $4,000 mensuales
-  - Loft 5: Amueblado · $6,000 mensuales
+  - Loft 8: Amueblado · $6,000 mensuales
+  - Loft 12: Amueblado · $6,300 mensuales · Próximamente
 
 ### Casa México 205
 - Tipo: Habitaciones (Habitacional)
-- Precio: Desde $2,500 mensuales MXN
+- Precio: $3,000 mensuales MXN
 - Dirección: Av. México 205, Col. La Moderna, León, Guanajuato, México
-- Ubicada enfrente del IMSS T1. Contamos con habitaciones con baño propio y con baño compartido. Agenda una cita para conocer más detalles.
-- Habitaciones disponibles:
-  - Habitación 2: $2,500 mensuales
-  - Habitación 8: $3,000 mensuales
-  - Habitación 24: Baño compartido · $3,000 mensuales
-  - Habitación 27: Clóset grande y baño propio · $5,500 mensuales
+- Ubicada enfrente del IMSS T1. Agenda una cita para conocer más detalles.
+- Habitación disponible:
+  - Habitación 12: Baño compartido · $3,000 mensuales · Disponible a partir del 16 de diciembre
 
 ### La Salle 207
 - Tipo: Habitaciones (Habitacional)
@@ -138,10 +140,11 @@
 
 ### Suecia 112
 - Tipo: Habitaciones (Habitacional)
-- Precio: $4,000 mensuales MXN
+- Precio: Desde $4,000 mensuales MXN
 - Dirección: Suecia 112, Col. Paraísos, León, Guanajuato, México
-- Habitación disponible de inmediato en la Col. Paraísos. Agenda una cita para conocerla.
-- Habitación disponible:
+- Habitaciones disponibles de inmediato en la Col. Paraísos. Agenda una cita para conocerlas.
+- Habitaciones disponibles:
+  - Habitación 3: $4,440 mensuales
   - Habitación 5: $4,000 mensuales
 
 ### Panorama 321
@@ -152,7 +155,6 @@
 - Habitaciones disponibles:
   - Habitación 2: $3,000 mensuales
   - Habitación 3: $3,000 mensuales
-  - Habitación 5: $3,000 mensuales
 
 ## Preguntas frecuentes
 
@@ -189,4 +191,4 @@ En JEGAR cada cliente es importante. Si necesitas un plazo distinto, con nuestra
 **¿Qué tipos de espacios comerciales ofrecen?**
 Disponemos de oficinas privadas, consultorios, locales comerciales y espacios corporativos adaptados a distintos giros de negocio.
 
-Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-11.
+Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-14.
