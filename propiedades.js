@@ -180,7 +180,7 @@ var PROPIEDADES = [
     direccion: "Blvd. Algeciras 1402, Col. Arbide, León",
     fachada: "img/urban-center-fachada.jpg",
     locales: [
-      { nombre: "Local 3", detalle: "$15,000 mensuales · Próximamente", fotos: [] }
+      { nombre: "Local 3", detalle: "$15,000 mensuales · Disponibilidad inmediata", fotos: [] }
     ]
   },
   {
@@ -188,47 +188,26 @@ var PROPIEDADES = [
     categoria: "Comercial",
     etiqueta: "Low cost · Ideal para emprendedores",
     tipo: "",
-    precio: "$2,800 mensuales",
+    precio: "$3,000 mensuales",
     direccion: "Cesáreo Boillot 313, Col. Panorama, León",
     descripcion: "Espacios de 10 m², pensados para emprendedores que van comenzando. Las fotos de la propiedad muestran las áreas comunes.",
-    titulo_unidades: "Espacio disponible",
+    titulo_unidades: "Espacios disponibles",
     locales: [
       {
         nombre: "Consultorio 2",
-        detalle: "10 m² · $2,800 mensuales",
+        detalle: "10 m² · $3,000 mensuales",
         fotos: [
           "img/casa-azul-consultorio-2a.jpg",
           "img/casa-azul-consultorio-2b.jpg"
         ]
-      }
+      },
+      { nombre: "Consultorio 5", detalle: "$3,000 mensuales", fotos: [] }
     ],
     fachada: [
       "img/casa-azul-fachada.jpg",
       "img/casa-azul-patio.jpg",
       "img/casa-azul-sala.jpg",
       "img/casa-azul-pasillo.jpg"
-    ]
-  },
-  {
-    nombre: "Sananda Centro Holístico",
-    categoria: "Comercial",
-    etiqueta: "Low cost · Ideal para emprendedores",
-    tipo: "",
-    precio: "$3,000 mensuales",
-    direccion: "Juan Bautista La Salle 603, Col. Panorama, León",
-    titulo_unidades: "Espacio disponible",
-    locales: [
-      {
-        nombre: "Cafetería",
-        detalle: "$3,000 mensuales",
-        fotos: []
-      }
-    ],
-    fachada: [
-      "img/sananda-fachada.jpg",
-      "img/sananda-patio.jpg",
-      "img/sananda-recepcion.jpg",
-      "img/sananda-sala.jpg"
     ]
   },
   {
@@ -240,6 +219,7 @@ var PROPIEDADES = [
     titulo_unidades: "Consultorios disponibles",
     locales: [
       { nombre: "Consultorio A", detalle: "$4,000 mensuales", fotos: [] },
+      { nombre: "Consultorio 5", detalle: "$5,000 mensuales", fotos: [] },
       { nombre: "Consultorio 7", detalle: "$5,000 mensuales", fotos: [] },
       { nombre: "Consultorio 8", detalle: "$5,000 mensuales", fotos: [] },
       { nombre: "Consultorio 9", detalle: "$5,000 mensuales", fotos: [] }
@@ -272,6 +252,20 @@ var PROPIEDADES = [
     fachada: [
       "img/esquina-arbide-fachada.jpg"
     ]
+  },
+  {
+    nombre: "Punto Roca",
+    categoria: "Comercial",
+    etiqueta: "Próximamente",
+    tipo: "Espacio comercial",
+    precio: "$10,000 mensuales",
+    direccion: "De la Roca 204, Col. Jardines del Moral, León",
+    descripcion: "Espacio comercial en la Col. Jardines del Moral. Se está terminando de preparar; agenda una cita para apartarlo.",
+    titulo_unidades: "Espacio próximamente disponible",
+    locales: [
+      { nombre: "Espacio 3", detalle: "$10,000 mensuales · Próximamente", fotos: [] }
+    ],
+    fachada: ["img/punto-roca-fachada.jpg"]
   },
   {
     nombre: "Catemaco 509",
@@ -352,7 +346,8 @@ var PROPIEDADES = [
           "img/lofts-arts-c-3.jpg"
         ]
       },
-      { nombre: "Loft 5", detalle: "Amueblado · $6,000 mensuales", fotos: [] }
+      { nombre: "Loft 8", detalle: "Amueblado · $6,000 mensuales", fotos: [] },
+      { nombre: "Loft 12", detalle: "Amueblado · $6,300 mensuales · Próximamente", fotos: [] }
     ],
     fachada: ["img/lofts-arts-fachada.jpg"]
   },
@@ -360,15 +355,12 @@ var PROPIEDADES = [
     nombre: "Casa México 205",
     categoria: "Habitacional",
     tipo: "Habitaciones",
-    precio: "Desde $2,500 mensuales",
+    precio: "$3,000 mensuales",
     direccion: "Av. México 205, Col. La Moderna, León",
-    descripcion: "Ubicada enfrente del IMSS T1. Contamos con habitaciones con baño propio y con baño compartido. Agenda una cita para conocer más detalles.",
-    titulo_unidades: "Habitaciones disponibles",
+    descripcion: "Ubicada enfrente del IMSS T1. Agenda una cita para conocer más detalles.",
+    titulo_unidades: "Habitación disponible",
     locales: [
-      { nombre: "Habitación 2", detalle: "$2,500 mensuales", fotos: [] },
-      { nombre: "Habitación 8", detalle: "$3,000 mensuales", fotos: [] },
-      { nombre: "Habitación 24", detalle: "Baño compartido · $3,000 mensuales", fotos: [] },
-      { nombre: "Habitación 27", detalle: "Clóset grande y baño propio · $5,500 mensuales", fotos: [] }
+      { nombre: "Habitación 12", detalle: "Baño compartido · $3,000 mensuales · Disponible a partir del 16 de diciembre", fotos: [] }
     ],
     fachada: [
       "img/casa-mexico-205-fachada.jpg",
@@ -403,11 +395,12 @@ var PROPIEDADES = [
     nombre: "Suecia 112",
     categoria: "Habitacional",
     tipo: "Habitaciones",
-    precio: "$4,000 mensuales",
+    precio: "Desde $4,000 mensuales",
     direccion: "Suecia 112, Col. Paraísos, León",
-    descripcion: "Habitación disponible de inmediato en la Col. Paraísos. Agenda una cita para conocerla.",
-    titulo_unidades: "Habitación disponible",
+    descripcion: "Habitaciones disponibles de inmediato en la Col. Paraísos. Agenda una cita para conocerlas.",
+    titulo_unidades: "Habitaciones disponibles",
     locales: [
+      { nombre: "Habitación 3", detalle: "$4,440 mensuales", fotos: [] },
       { nombre: "Habitación 5", detalle: "$4,000 mensuales", fotos: [] }
     ],
     fachada: ["img/suecia-112-fachada.jpg"]
@@ -429,8 +422,7 @@ var PROPIEDADES = [
           "img/panorama-321-hab-2-2.jpg"
         ]
       },
-      { nombre: "Habitación 3", detalle: "$3,000 mensuales", fotos: [] },
-      { nombre: "Habitación 5", detalle: "$3,000 mensuales", fotos: [] }
+      { nombre: "Habitación 3", detalle: "$3,000 mensuales", fotos: [] }
     ],
     fachada: ["img/avenida-panorama-fachada.jpg"]
   }
