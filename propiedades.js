@@ -291,27 +291,6 @@ var PROPIEDADES = [
     ]
   },
   {
-    nombre: "Coahuila 705",
-    categoria: "Habitacional",
-    tipo: "Loft",
-    precio: "$6,000 mensuales",
-    direccion: "Coahuila 705, Col. Arbide, León",
-    descripcion: "Loft habitacional en la Col. Arbide. Agenda una cita para conocerlo.",
-    titulo_unidades: "Loft disponible",
-    locales: [
-      {
-        nombre: "Loft 4",
-        detalle: "$6,000 mensuales",
-        fotos: [
-          "img/coahuila-705-loft-4-cocina.jpg",
-          "img/coahuila-705-loft-4-ventanal.jpg",
-          "img/coahuila-705-loft-4-bano.jpg"
-        ]
-      }
-    ],
-    fachada: ["img/lofts-arbide-fachada.jpg"]
-  },
-  {
     nombre: "Lofts Arts",
     categoria: "Habitacional",
     tipo: "Mini lofts amueblados",
@@ -376,20 +355,12 @@ var PROPIEDADES = [
     tipo: "Habitaciones",
     precio: "$3,500 mensuales",
     direccion: "Juan Bautista La Salle 207, Col. Panorama, León",
-    descripcion: "Habitación amueblada con baño compartido en la Col. Panorama. Agenda una cita para conocerla.",
-    incluye: [
-      "Amueblada",
-      "Escritorio",
-      "Clóset",
-      "Baño compartido"
+    descripcion: "Habitación disponible de inmediato en la Col. Panorama. Agenda una cita para conocerla.",
+    titulo_unidades: "Habitación disponible",
+    locales: [
+      { nombre: "Habitación 6", detalle: "$3,500 mensuales", fotos: [] }
     ],
-    fachada: [
-      "img/salle-207-hab-1.jpg",
-      "img/salle-207-hab-2.jpg",
-      "img/salle-207-hab-3.jpg",
-      "img/salle-207-hab-4.jpg",
-      "img/salle-207-fachada.jpg"
-    ]
+    fachada: ["img/salle-207-fachada.jpg"]
   },
   {
     nombre: "Suecia 112",
