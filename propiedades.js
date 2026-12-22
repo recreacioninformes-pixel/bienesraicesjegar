@@ -98,13 +98,6 @@ var PROPIEDADES = [
         ]
       },
       {
-        nombre: "Oficina 7",
-        detalle: "9.40 m² · Planta baja · $6,500 mensuales",
-        fotos: [
-          "img/san-fernando-303-oficina-7.jpg"
-        ]
-      },
-      {
         nombre: "Oficina 10",
         detalle: "8.20 m² · Planta alta · $6,000 mensuales",
         fotos: [
