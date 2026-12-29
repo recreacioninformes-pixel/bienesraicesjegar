@@ -166,6 +166,29 @@ var PROPIEDADES = [
     ]
   },
   {
+    nombre: "Market Square",
+    nombre_jegar_one: "Market Square Bocanegra",
+    categoria: "Comercial",
+    etiqueta: "Nuevo",
+    tipo: "Local comercial y consultorios",
+    precio: "",
+    direccion: "Blvd. González Bocanegra 203, Col. León Moderno, León",
+    descripcion: "Un local comercial con frente de cristal a pie de calle y ocho consultorios en la Col. León Moderno. Pregunta por precios y agenda una cita para conocerlos.",
+    titulo_unidades: "Espacios disponibles",
+    locales: [
+      { nombre: "Local 1", detalle: "Planta baja, frente de cristal", fotos: ["img/market-square-bocanegra-fachada.jpg"] },
+      { nombre: "Consultorio 2", detalle: "", fotos: [] },
+      { nombre: "Consultorio 3", detalle: "", fotos: [] },
+      { nombre: "Consultorio 4", detalle: "", fotos: [] },
+      { nombre: "Consultorio 5", detalle: "", fotos: [] },
+      { nombre: "Consultorio 6", detalle: "", fotos: [] },
+      { nombre: "Consultorio 7", detalle: "", fotos: [] },
+      { nombre: "Consultorio 8", detalle: "", fotos: [] },
+      { nombre: "Consultorio 9", detalle: "", fotos: [] }
+    ],
+    fachada: ["img/market-square-bocanegra-fachada.jpg"]
+  },
+  {
     nombre: "Urban Center",
     categoria: "Comercial",
     tipo: "Locales comerciales",
@@ -407,6 +430,13 @@ var PORTAFOLIO = [
     categoria: "Comercial",
     direccion: "Calle Dos Oriente 103, Col. San Jerónimo, León",
     foto: "img/tns-render-3.jpg"
+  },
+  {
+    nombre: "Market Square",
+    etiqueta: "Nuevo",
+    categoria: "Comercial",
+    direccion: "Blvd. González Bocanegra 203, Col. León Moderno, León",
+    foto: "img/market-square-bocanegra-fachada.jpg"
   },
   {
     nombre: "Lofts Arts",
