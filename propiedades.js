@@ -190,6 +190,16 @@ var PROPIEDADES = [
     fachada: ["img/market-square-bocanegra-fachada.jpg"]
   },
   {
+    nombre: "Casa Oliva",
+    categoria: "Comercial",
+    etiqueta: "Próximamente",
+    tipo: "Casa para local comercial",
+    precio: "",
+    direccion: "Blvd. Campestre 1623, León",
+    descripcion: "Casa en zona comercial, frente a Costco, para poner tu negocio. Se está terminando de preparar y puedes adecuarla a tu giro. Pregunta por precios y agenda una cita para conocerla.",
+    fachada: ["img/casa-oliva-fachada.jpg"]
+  },
+  {
     nombre: "Urban Center",
     categoria: "Comercial",
     tipo: "Locales comerciales",
@@ -438,6 +448,13 @@ var PORTAFOLIO = [
     categoria: "Comercial",
     direccion: "Blvd. González Bocanegra 203, Col. León Moderno, León",
     foto: "img/market-square-bocanegra-fachada.jpg"
+  },
+  {
+    nombre: "Casa Oliva",
+    etiqueta: "Próximamente",
+    categoria: "Comercial",
+    direccion: "Blvd. Campestre 1623, León",
+    foto: "img/casa-oliva-fachada.jpg"
   },
   {
     nombre: "Lofts Arts",
