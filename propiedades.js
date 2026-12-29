@@ -168,6 +168,7 @@ var PROPIEDADES = [
   {
     nombre: "Market Square",
     nombre_jegar_one: "Market Square Bocanegra",
+    paginas: ["consultorios"],
     categoria: "Comercial",
     etiqueta: "Nuevo",
     tipo: "Local comercial y consultorios",
