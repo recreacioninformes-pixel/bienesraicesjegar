@@ -50,6 +50,21 @@
 - Club de negocios con oficinas privadas y coworking para brokers y empresarios. Trabaja, recibe a tus clientes y conecta con una comunidad que genera negocios. Lugares limitados. (Imágenes ilustrativas generadas con IA).
 - Incluye: Oficinas privadas; Mesa compartida (day pass); Sala de juntas; Business lounge; Eventos de networking; Valet parking
 
+### Market Square
+- Tipo: Local comercial y consultorios (Comercial)
+- Dirección: Blvd. González Bocanegra 203, Col. León Moderno, León, Guanajuato, México
+- Un local comercial con frente de cristal a pie de calle y ocho consultorios en la Col. León Moderno. Pregunta por precios y agenda una cita para conocerlos.
+- Espacios disponibles:
+  - Local 1: Planta baja, frente de cristal
+  - Consultorio 2
+  - Consultorio 3
+  - Consultorio 4
+  - Consultorio 5
+  - Consultorio 6
+  - Consultorio 7
+  - Consultorio 8
+  - Consultorio 9
+
 ### Urban Center
 - Tipo: Locales comerciales (Comercial)
 - Precio: $15,000 mensuales MXN
@@ -183,4 +198,4 @@ En JEGAR cada cliente es importante. Si necesitas un plazo distinto, con nuestra
 **¿Qué tipos de espacios comerciales ofrecen?**
 Disponemos de oficinas privadas, consultorios, locales comerciales y espacios corporativos adaptados a distintos giros de negocio.
 
-Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-22.
+Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-29.
