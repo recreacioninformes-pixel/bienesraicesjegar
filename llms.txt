@@ -65,6 +65,11 @@
   - Consultorio 8
   - Consultorio 9
 
+### Casa Oliva
+- Tipo: Casa para local comercial (Comercial)
+- Dirección: Blvd. Campestre 1623, León, Guanajuato, México
+- Casa en zona comercial, frente a Costco, para poner tu negocio. Se está terminando de preparar y puedes adecuarla a tu giro. Pregunta por precios y agenda una cita para conocerla.
+
 ### Urban Center
 - Tipo: Locales comerciales (Comercial)
 - Precio: $15,000 mensuales MXN
