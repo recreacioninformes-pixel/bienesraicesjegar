@@ -413,8 +413,8 @@ var PROPIEDADES = [
       { nombre: "Habitación 1", detalle: "Dos camas · Baño compartido · $4,000 mensuales", fotos: ["img/insurgentes-1904-hab-1-1.jpg", "img/insurgentes-1904-hab-1-2.jpg", "img/insurgentes-1904-hab-1-3.jpg"] },
       { nombre: "Habitación 2", detalle: "Baño compartido · $2,750 mensuales", fotos: ["img/insurgentes-1904-hab-2-1.jpg", "img/insurgentes-1904-hab-2-2.jpg"] },
       { nombre: "Habitación 3", detalle: "Baño propio · $4,000 mensuales", fotos: ["img/insurgentes-1904-hab-3-1.jpg", "img/insurgentes-1904-hab-3-2.jpg", "img/insurgentes-1904-hab-3-3.jpg", "img/insurgentes-1904-hab-3-4.jpg"] },
-      { nombre: "Habitación 4", detalle: "Baño compartido · $2,750 mensuales", fotos: [] },
-      { nombre: "Habitación 5", detalle: "Baño compartido · $2,750 mensuales", fotos: [] }
+      { nombre: "Habitación 4", detalle: "Baño compartido · $2,750 mensuales", fotos: ["img/insurgentes-1904-hab-4-1.jpg"] },
+      { nombre: "Habitación 5", detalle: "Baño compartido · $2,750 mensuales", fotos: ["img/insurgentes-1904-hab-5-1.jpg"] }
     ],
     fachada: ["img/punto-panorama-fachada.jpg"]
   }
