@@ -329,8 +329,18 @@ var PROPIEDADES = [
           "img/lofts-arts-c-3.jpg"
         ]
       },
+      {
+        nombre: "Loft 6",
+        detalle: "Amueblado · $7,000 mensuales",
+        fotos: [
+          "img/lofts-arts-6-1.jpg",
+          "img/lofts-arts-6-2.jpg",
+          "img/lofts-arts-6-3.jpg",
+          "img/lofts-arts-6-4.jpg"
+        ]
+      },
       { nombre: "Loft 8", detalle: "Amueblado · $6,000 mensuales", fotos: [] },
-      { nombre: "Loft 12", detalle: "Amueblado · $6,300 mensuales · Próximamente", fotos: [] }
+      { nombre: "Loft 12", detalle: "Amueblado · $6,300 mensuales", fotos: [] }
     ],
     fachada: ["img/lofts-arts-fachada.jpg"]
   },
