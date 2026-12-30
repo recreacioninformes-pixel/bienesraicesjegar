@@ -162,15 +162,15 @@
 
 ### Insurgentes 1904
 - Tipo: Habitaciones (Habitacional)
-- Precio: $3,000 mensuales MXN
+- Precio: Desde $2,750 mensuales MXN
 - Dirección: Blvd. Insurgentes 1904, Col. Panorama, León, Guanajuato, México
-- Habitaciones en la Col. Panorama. Agenda una cita para conocerlas.
+- Habitaciones disponibles de inmediato en la Col. Panorama, con baño propio o compartido. Agenda una cita para conocerlas.
 - Habitaciones disponibles:
-  - Habitación 1: $3,000 mensuales
-  - Habitación 2: $3,000 mensuales
-  - Habitación 3: $3,000 mensuales
-  - Habitación 4: $3,000 mensuales
-  - Habitación 5: $3,000 mensuales
+  - Habitación 1: Baño compartido · $4,000 mensuales
+  - Habitación 2: Baño compartido · $2,750 mensuales
+  - Habitación 3: Baño propio · $4,000 mensuales
+  - Habitación 4: Baño compartido · $2,750 mensuales
+  - Habitación 5: Baño compartido · $2,750 mensuales
 
 ## Preguntas frecuentes
 
