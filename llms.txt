@@ -143,15 +143,6 @@
 - Habitación disponible:
   - Habitación 6: $3,500 mensuales
 
-### Suecia 112
-- Tipo: Habitaciones (Habitacional)
-- Precio: Desde $4,000 mensuales MXN
-- Dirección: Suecia 112, Col. Paraísos, León, Guanajuato, México
-- Habitaciones disponibles de inmediato en la Col. Paraísos. Agenda una cita para conocerlas.
-- Habitaciones disponibles:
-  - Habitación 3: $4,440 mensuales
-  - Habitación 5: $4,000 mensuales
-
 ### Panorama 321
 - Tipo: Habitaciones (Habitacional)
 - Precio: $3,000 mensuales MXN

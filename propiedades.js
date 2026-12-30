@@ -386,20 +386,6 @@ var PROPIEDADES = [
     fachada: ["img/salle-207-fachada.jpg"]
   },
   {
-    nombre: "Suecia 112",
-    categoria: "Habitacional",
-    tipo: "Habitaciones",
-    precio: "Desde $4,000 mensuales",
-    direccion: "Suecia 112, Col. Paraísos, León",
-    descripcion: "Habitaciones disponibles de inmediato en la Col. Paraísos. Agenda una cita para conocerlas.",
-    titulo_unidades: "Habitaciones disponibles",
-    locales: [
-      { nombre: "Habitación 3", detalle: "$4,440 mensuales", fotos: [] },
-      { nombre: "Habitación 5", detalle: "$4,000 mensuales", fotos: [] }
-    ],
-    fachada: ["img/suecia-112-fachada.jpg"]
-  },
-  {
     nombre: "Panorama 321",
     categoria: "Habitacional",
     tipo: "Habitaciones",
