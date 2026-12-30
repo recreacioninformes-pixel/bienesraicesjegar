@@ -400,6 +400,23 @@ var PROPIEDADES = [
       { nombre: "Habitación 3", detalle: "$3,000 mensuales", fotos: [] }
     ],
     fachada: ["img/avenida-panorama-fachada.jpg"]
+  },
+  {
+    nombre: "Insurgentes 1904",
+    categoria: "Habitacional",
+    tipo: "Habitaciones",
+    precio: "$3,000 mensuales",
+    direccion: "Blvd. Insurgentes 1904, Col. Panorama, León",
+    descripcion: "Habitaciones en la Col. Panorama. Agenda una cita para conocerlas.",
+    titulo_unidades: "Habitaciones disponibles",
+    locales: [
+      { nombre: "Habitación 1", detalle: "$3,000 mensuales", fotos: [] },
+      { nombre: "Habitación 2", detalle: "$3,000 mensuales", fotos: [] },
+      { nombre: "Habitación 3", detalle: "$3,000 mensuales", fotos: [] },
+      { nombre: "Habitación 4", detalle: "$3,000 mensuales", fotos: [] },
+      { nombre: "Habitación 5", detalle: "$3,000 mensuales", fotos: [] }
+    ],
+    fachada: ["img/punto-panorama-fachada.jpg"]
   }
 ];
 
