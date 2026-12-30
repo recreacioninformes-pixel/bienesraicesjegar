@@ -272,7 +272,8 @@ var PROPIEDADES = [
         nombre: "Consultorio 7",
         detalle: "$3,000 mensuales",
         fotos: [
-          "img/esquina-arbide-espacio-7-1.jpg"
+          "img/esquina-arbide-consultorio-7-1.jpg",
+          "img/esquina-arbide-consultorio-7-2.jpg"
         ]
       }
     ],
