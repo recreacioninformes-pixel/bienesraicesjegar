@@ -113,14 +113,6 @@
 
 ## Espacios habitacionales disponibles en renta
 
-### Catemaco 509
-- Tipo: Habitaciones (Habitacional)
-- Precio: $2,200 mensuales MXN
-- Dirección: Lago de Catemaco 509, Col. Lomas de la Trinidad, León, Guanajuato, México
-- Habitación low cost en la Col. Lomas de la Trinidad. Agenda una cita para conocerla.
-- Habitación disponible:
-  - Habitación 11: $2,200 mensuales
-
 ### Lofts Arts
 - Tipo: Mini lofts amueblados (Habitacional)
 - Precio: Desde $4,000 mensuales MXN
@@ -203,4 +195,4 @@ En JEGAR cada cliente es importante. Si necesitas un plazo distinto, con nuestra
 **¿Qué tipos de espacios comerciales ofrecen?**
 Disponemos de oficinas privadas, consultorios, locales comerciales y espacios corporativos adaptados a distintos giros de negocio.
 
-Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-29.
+Precios en pesos mexicanos (MXN), por mes, sujetos a disponibilidad. Última actualización: 2026-12-30.

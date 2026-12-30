@@ -295,29 +295,6 @@ var PROPIEDADES = [
     fachada: ["img/punto-roca-fachada.jpg"]
   },
   {
-    nombre: "Catemaco 509",
-    categoria: "Habitacional",
-    etiqueta: "Low cost",
-    tipo: "Habitaciones",
-    precio: "$2,200 mensuales",
-    direccion: "Lago de Catemaco 509, Col. Lomas de la Trinidad, León",
-    descripcion: "Habitación low cost en la Col. Lomas de la Trinidad. Agenda una cita para conocerla.",
-    titulo_unidades: "Habitación disponible",
-    locales: [
-      { nombre: "Habitación 11", detalle: "$2,200 mensuales", fotos: [] }
-    ],
-    fachada: [
-      "img/catemaco-509-1.jpg",
-      "img/catemaco-509-2.jpg",
-      "img/catemaco-509-3.jpg",
-      "img/catemaco-509-4.jpg",
-      "img/catemaco-509-5.jpg",
-      "img/catemaco-509-6.jpg",
-      "img/catemaco-509-7.jpg",
-      "img/catemaco-509-8.jpg"
-    ]
-  },
-  {
     nombre: "Lofts Arts",
     categoria: "Habitacional",
     tipo: "Mini lofts amueblados",
